@@ -1,0 +1,9 @@
+{
+  "name": "agentmemory-cli",
+  "version": "0.1.0",
+  "description": "Persistent memory for AI coding agents — save, search, and recall context across sessions",
+  "bin": {
+    "agentmemory-cli": "./index.ts"
+  },
+  "dependencies": {}
+}
